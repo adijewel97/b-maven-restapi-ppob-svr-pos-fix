@@ -1,0 +1,166 @@
+mvn archetype:generate -DgroupId=com.example.socketserver -DartifactId=SocketServerApp -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
+
+mvn archetype:generate -DgroupId=com.example.socketserver -DartifactId=maven-restapi-ppob-svr-ntl -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
+
+mvn archetype:generate -DgroupId=com.example.socketclient -DartifactId=maven-restapi-ppob-cln-ntl -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
+
+
+
+
+maven-restapi-ppob-svr-ntl
+├── pom.xml
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── example
+│   │   │           └── socketserver
+│   │   │               ├── SocketServer.java
+│   │   ├── resources
+│   │   └── webapp
+│   │       ├── META-INF
+│   │       ├── WEB-INF
+│   │       │   ├── web.xml
+│   │       └── index.jsp
+└── target
+
+mvn dependency:purge-local-repository
+mvn clean install
+
+<!-- Plugin untuk Membuat Fat JAR (JAR dengan Semua Dependensi) -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.3.0</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+
+jar tf target/SocketServerApp.jar | findstr "ojdbc"
+
+-------------------
+mvn clean package
+java -jar target/SocketServerAppPos.jar
+
+
+java -jar target/SocketServerAppPos.jar
+
+
+2110 rc 0088
+"ServerResponse": "21105030004102010002051150400000000000000000000000000012025010801131060170700800610088133008CA011122112005828000PENYAMBUNGAN BARU        2016041202022222 00000000000UMAR ABDI                196A38CDEB3F4AFDB966977BBA91BBBF054Bila Mati Lampu hub :\"Tukang Listrik\" atau \" PE EL EN\"",
+"serverResponseParsing": [
+{
+    "mti": "2110",
+    "bitMap": "5030004102010002",
+    "pan_len": "05",
+    "pan": "11504",
+    "ISOCurrCode": "000",
+    "CurrMinorUnit": "0",
+    "CurrValueAmount": "000000000000",
+    "switcher_tan": "000000000001",
+    "dtl_trans": "20250108011310",
+    "merchant": "6017",
+    "bank_len": "07",
+    "bank_id": "0080061",
+    "RC": "0088",
+    "apd_Len": "133",
+    "switcher_id": "008CA01",
+    "register_num": "1122112005828",
+    "trans_code": "000",
+    "trans_name": "PENYAMBUNGAN BARU        ",
+    "register_date": "20160412",
+    "register_expiredate": "02022222",
+    "Subscriber_id": " 00000000000",
+    "Subscriber_name": "UMAR ABDI                ",
+    "refnunum_srv": "196A38CDEB3F4AFDB966977BBA91BBBF",
+    "refnunum_switch": "054Bi",
+    "service_unitaddress": "la Mati Lampu hub :\"Tukang Listrik\"",
+    "service_unitphone": " atau \" PE EL E",
+    "trans_amount_minorunit": "N",
+    "trans_amount": ""
+}
+
+rc 0000 dev
+"ServerResponse": "21105030004102010004051150436000000008660000000000000012025010801131060170700800610000235008CA011122112005828012PENYAMBUNGAN BARU        2016041202022222            UMAR ABDI                B04F2B4E71B04125B4987484444146AD11221                                   123            200000000086600000200000000086600000200000000000220101200000000000000000",
+
+"mti": "2110",
+"bitMap": "5030004102010004",
+"pan_len": "05",
+"pan": "11504",
+"ISOCurrCode": "360",
+"CurrMinorUnit": "0",
+"CurrValueAmount": "000000866000",
+"switcher_tan": "000000000001",
+"dtl_trans": "20250108011310",
+"merchant": "6017",
+"bank_len": "07",
+"bank_id": "0080061",
+"RC": "0000",
+"apd_Len": "235",
+"switcher_id": "008CA01",
+"register_num": "1122112005828",
+"trans_code": "012",
+"trans_name": "PENYAMBUNGAN BARU        ",
+"register_date": "20160412",
+"register_expiredate": "02022222",
+"Subscriber_id": "            ",
+"Subscriber_name": "UMAR ABDI                ",
+"refnunum_srv": "B04F2B4E71B04125B4987484444146AD",
+"refnunum_switch": "11221",
+"service_unitaddress": "                                   ",
+"service_unitphone": "123            ",
+"trans_amount_minorunit": "2",
+"trans_amount": "00000000086600000",
+"servbill_minorunit": "2",
+"servbill_value": "00000000086600000",
+"servbill_ChargeAdminMinorUnit": "2",
+"servbill_ChargeAdminValue": "0000000000",
+"apd2_Len": "022",
+"apd2_BillCompType": "01",
+"apd2_BillCompMinorunit": "0",
+"apd2_BillCompValueAmount": "1200000000000000000"
+
+local server
+"mti": "2110",
+"bitMap": "5030004102010004",
+"pan_len": "05",
+"pan": "11504",
+"ISOCurrCode": "360",
+"CurrMinorUnit": "0",
+"CurrValueAmount": "000000866000",
+"switcher_tan": "000000000001",
+"dtl_trans": "20250108011310",
+"merchant": "6017",
+"bank_len": "07",
+"bank_id": "0080061",
+"RC": "0000",
+"apd_Len": "235",
+"switcher_id": "008CA01",
+"register_num": "1122112005828",
+"trans_code": "012",
+"trans_name": "PENYAMBUNGAN BARU        ",
+"register_date": "20160412",
+"register_expiredate": "02022222",
+"Subscriber_id": "            ",
+"Subscriber_name": "UMAR ABDI                ",
+"refnunum_srv": "C50E431F5B413A59441F5D57663A5334",
+"service_unit": "11221",
+"service_unitaddress": "RTG. KRUENG GEUKUEH                ",
+"service_unitphone": "123            ",
+"trans_amount_minorunit": "2",
+"trans_amount": "00000000086600000",
+"servbill_minorunit": "2",
+"servbill_value": "00000000086600000",
+"servbill_ChargeAdminMinorUnit": "2",
+"servbill_ChargeAdminValue": "0000000000",
+"apd2_Len": "022",
+"apd2_BillCompType": "01",
+"apd2_BillCompMinorunit": "0",
+"apd2_BillCompValueAmount": "1200000000000000000"
+

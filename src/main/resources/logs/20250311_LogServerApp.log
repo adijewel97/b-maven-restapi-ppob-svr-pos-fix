@@ -1,0 +1,99 @@
+2025-03-11 16:44:33.306 - INFO:  - Server socket berjalan di 127.0.0.1:55101
+2025-03-11 16:45:56.063 - INFO:  - Client terhubung: /127.0.0.1
+2025-03-11 16:45:56.069 - INFO: [CLIENT] - Menunggu pesan dari client...
+2025-03-11 16:45:56.077 - INFO: [CLIENT] - IP Client: 127.0.0.1
+2025-03-11 16:45:56.078 - INFO: [REQUEST] - Pesan lengkap diterima:
+  2800001000000101000020250311164555001007008CA01
+2025-03-11 16:45:56.127 - INFO: [PARSING] - Inquery 2800:
+[
+  {
+    "mti": "2800",
+    "bit_map": "0010000001010000",
+    "dtl_trans": "20250311164555",
+    "action_code": "001",
+    "apd_len": "007",
+    "switcher_id": "008CA01"
+  }
+]
+2025-03-11 16:45:56.909 - INFO: ipclient: 127.0.0.1
+2025-03-11 16:45:56.911 - INFO: [RESPONSE] - Mengirim respons ke client 2810:
+  28104030004100010000202503111645550000001007008CA01ÿ
+2025-03-11 16:45:56.912 - INFO: [PARSING] - Respons 2810:
+[
+  {
+    "mti": "2810",
+    "bit_map": "4030004100010000",
+    "dtl_trans": "20250311164555",
+    "rc": "0000",
+    "action_code": "001",
+    "apd_len": "007",
+    "switcher_id": "008CA01"
+  }
+]
+2025-03-11 16:47:01.507 - INFO:  - Client terhubung: /127.0.0.1
+2025-03-11 16:47:01.508 - INFO: [CLIENT] - Menunggu pesan dari client...
+2025-03-11 16:47:01.509 - INFO: [CLIENT] - IP Client: 127.0.0.1
+2025-03-11 16:47:01.509 - INFO: [REQUEST] - Pesan lengkap diterima:
+  210040300041000100000511504000000000001202503111647016017070080061023008CA011122112005828000
+2025-03-11 16:47:01.510 - INFO: [PARSING] - Inquery 2100:
+[
+  {
+    "mti": "2100",
+    "bit_map": "4030004100010000",
+    "pan_len": "05",
+    "pan": "11504",
+    "switcher_tan": "000000000001",
+    "dtl_trans": "20250311164701",
+    "merchant": "6017",
+    "bank_len": "07",
+    "bank_id": "0080061",
+    "apd_len": "023",
+    "switcher_id": "008CA01",
+    "register_num": "1122112005828",
+    "trans_code": "000"
+  }
+]
+2025-03-11 16:47:01.658 - INFO: ipclient: 127.0.0.1
+2025-03-11 16:47:01.659 - INFO: [RESPONSE] - Mengirim respons ke client 2110:
+  21105030004102010004051150436000000008660000000000000012025031116470160170700800610000023008CA011122112005828012PENYAMBUNGAN BARU        2016041202022222            UMAR ABDI                3A522334210D663A5061602C0E66C50A11221RTG. KRUENG GEUKUEH                123            200000000086600000200000000086600000200000000000220101200000000000000000ÿ
+2025-03-11 16:47:01.660 - INFO: [PARSING] - Respons 2110:
+[
+  {
+    "mti": "2110",
+    "bitMap": "5030004102010004",
+    "pan_len": "05",
+    "pan": "11504",
+    "ISOCurrCode": "360",
+    "CurrMinorUnit": "0",
+    "CurrValueAmount": "000000866000",
+    "switcher_tan": "000000000001",
+    "dtl_trans": "20250311164701",
+    "merchant": "6017",
+    "bank_len": "07",
+    "bank_id": "0080061",
+    "RC": "0000",
+    "apd_Len": "023",
+    "switcher_id": "008CA01",
+    "register_num": "1122112005828",
+    "trans_code": "012",
+    "trans_name": "PENYAMBUNGAN BARU        ",
+    "register_date": "20160412",
+    "register_expiredate": "02022222",
+    "Subscriber_id": "            ",
+    "Subscriber_name": "UMAR ABDI                ",
+    "refnunum_srv": "3A522334210D663A5061602C0E66C50A",
+    "service_unit": "11221",
+    "service_unitaddress": "RTG. KRUENG GEUKUEH                ",
+    "service_unitphone": "123            ",
+    "trans_amount_minorunit": "2",
+    "trans_amount": "00000000086600000",
+    "servbill_minorunit": "2",
+    "servbill_value": "00000000086600000",
+    "servbill_ChargeAdminMinorUnit": "2",
+    "servbill_ChargeAdminValue": "0000000000",
+    "apd2_Len": "022",
+    "apd2_BillCompType": "01",
+    "apd2_BillCompMinorunit": "0",
+    "apd2_BillCompValueAmount": "1200000000000000000"
+  }
+]

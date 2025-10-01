@@ -1,0 +1,70 @@
+SET DEFINE OFF;
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6012', 'POS LAMA');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6021', 'PC POS');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6023', 'SMS POS');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6025', 'MOBILE POS');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6019', 'ADM');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6016', 'Phone Banking');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6000', 'PP NONA');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6022', 'EDC POS');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6015', 'Kiosk (keliling)');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6018', 'EDC');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6010', 'Teller');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6017', 'Mobile Banking');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6014', 'Internet Banking');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6013', 'Auto Debet/Giralisasi');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6011', 'ATM');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6091', 'ICON PAY');
+Insert into USERADISPPOBNTL.MST_MERCHANT
+   (CDC_M_ID, CDC_M_NAME)
+ Values
+   ('6092', 'ICONPAY VA');
+COMMIT;
